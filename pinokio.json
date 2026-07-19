@@ -1,0 +1,8 @@
+{
+  "title": "Irodori-TTS-Server",
+  "description": "Irodori-TTS-Server is OpenAI Text-to-Speech API compatible server for Irodori-TTS ",
+  "plugin": {
+    "menu": []
+  },
+  "icon": "icon.jpg"
+}
